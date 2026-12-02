@@ -459,13 +459,74 @@
 @keyframes rainbowShift{0%{background-position:0% 50%}100%{background-position:300% 50%}}@keyframes rainbowSpin{to{transform:rotate(360deg)}}
 .skinGrid .card.skin{overflow:visible}.skinGrid .skinPreview{transform:scale(.95)}
 
-.skin-liora .cape,.battleSkin.skin-liora .cape{background:linear-gradient(145deg,#ff8fc8,#5c2b86)}.skin-liora .body,.battleSkin.skin-liora .body{background:linear-gradient(145deg,#fff0fb,#d35b9b)}.skin-liora .gem,.battleSkin.skin-liora .gem{background:#fff;box-shadow:0 0 22px #ff9bd8}.skin-drax .cape,.battleSkin.skin-drax .cape{background:linear-gradient(145deg,#ff8a35,#5a0c08)}.skin-drax .body,.battleSkin.skin-drax .body{background:linear-gradient(145deg,#ffb04a,#b42012)}.skin-drax .gem,.battleSkin.skin-drax .gem{background:#ffe15a;box-shadow:0 0 22px #ff6a2a}.skin-selene .cape,.battleSkin.skin-selene .cape{background:linear-gradient(145deg,#8f78ff,#19164d)}.skin-selene .body,.battleSkin.skin-selene .body{background:linear-gradient(145deg,#c7c2ff,#5146b8)}.skin-selene .gem,.battleSkin.skin-selene .gem{background:#d7e4ff;box-shadow:0 0 24px #8d7dff}.skin-toren .cape,.battleSkin.skin-toren .cape{background:linear-gradient(145deg,#4bd8ff,#123c65)}.skin-toren .body,.battleSkin.skin-toren .body{background:linear-gradient(145deg,#8beaff,#2d6ca8)}.skin-toren .gem,.battleSkin.skin-toren .gem{background:#eaffff;box-shadow:0 0 24px #44dfff}.skin-zeph .cape,.battleSkin.skin-zeph .cape{background:linear-gradient(145deg,#e7f4ff,#4777aa)}.skin-zeph .body,.battleSkin.skin-zeph .body{background:linear-gradient(145deg,#ffffff,#82b4e8)}.skin-zeph .gem,.battleSkin.skin-zeph .gem{background:#f4fbff;box-shadow:0 0 22px #79cfff}.skin-aria .cape,.battleSkin.skin-aria .cape{background:linear-gradient(145deg,#ffdc70,#9d55ff,#38d8ff)}.skin-aria .body,.battleSkin.skin-aria .body{background:linear-gradient(145deg,#fff4b0,#8e6cf0)}.skin-aria .gem,.battleSkin.skin-aria .gem{background:#fff;box-shadow:0 0 26px #ffe36e}.skin-liora-royal .cape,.battleSkin.skin-liora-royal .cape{background:linear-gradient(145deg,#ffd76a,#a92770)}.skin-liora-royal .body,.battleSkin.skin-liora-royal .body{background:linear-gradient(145deg,#fff,#ff8dc7)}.skin-drax-obsidian .cape,.battleSkin.skin-drax-obsidian .cape{background:linear-gradient(145deg,#ff5d2a,#160d1d)}.skin-drax-obsidian .body,.battleSkin.skin-drax-obsidian .body{background:linear-gradient(145deg,#2b2539,#b63224)}.skin-selene-rose .cape,.battleSkin.skin-selene-rose .cape{background:linear-gradient(145deg,#f2a1ff,#4735a3)}.skin-selene-rose .body,.battleSkin.skin-selene-rose .body{background:linear-gradient(145deg,#ffe4ff,#8d68d8)}.skin-toren-storm .cape,.battleSkin.skin-toren-storm .cape{background:linear-gradient(145deg,#b9f8ff,#176a9a)}.skin-toren-storm .body,.battleSkin.skin-toren-storm .body{background:linear-gradient(145deg,#e8ffff,#328ac4)}.skin-zeph-gold .cape,.battleSkin.skin-zeph-gold .cape{background:linear-gradient(145deg,#fff1a0,#b67818)}.skin-zeph-gold .body,.battleSkin.skin-zeph-gold .body{background:linear-gradient(145deg,#fffbe0,#d7a62f)}.skin-aria-cosmic .cape,.battleSkin.skin-aria-cosmic .cape{background:linear-gradient(145deg,#ff75c8,#7048ff,#22d9ff)}.skin-aria-cosmic .body,.battleSkin.skin-aria-cosmic .body{background:linear-gradient(145deg,#ffe0f7,#7f65ed)}.equipment17{margin-top:8px;padding:8px;border:1px solid #7d6695;border-radius:10px;background:#0d101b;font-size:12px;color:#f0cf70} .p15{border-color:#e4a7ff;background:linear-gradient(#4d2b62,#211126)}</style>
+.skin-liora .cape,.battleSkin.skin-liora .cape{background:linear-gradient(145deg,#ff8fc8,#5c2b86)}.skin-liora .body,.battleSkin.skin-liora .body{background:linear-gradient(145deg,#fff0fb,#d35b9b)}.skin-liora .gem,.battleSkin.skin-liora .gem{background:#fff;box-shadow:0 0 22px #ff9bd8}.skin-drax .cape,.battleSkin.skin-drax .cape{background:linear-gradient(145deg,#ff8a35,#5a0c08)}.skin-drax .body,.battleSkin.skin-drax .body{background:linear-gradient(145deg,#ffb04a,#b42012)}.skin-drax .gem,.battleSkin.skin-drax .gem{background:#ffe15a;box-shadow:0 0 22px #ff6a2a}.skin-selene .cape,.battleSkin.skin-selene .cape{background:linear-gradient(145deg,#8f78ff,#19164d)}.skin-selene .body,.battleSkin.skin-selene .body{background:linear-gradient(145deg,#c7c2ff,#5146b8)}.skin-selene .gem,.battleSkin.skin-selene .gem{background:#d7e4ff;box-shadow:0 0 24px #8d7dff}.skin-toren .cape,.battleSkin.skin-toren .cape{background:linear-gradient(145deg,#4bd8ff,#123c65)}.skin-toren .body,.battleSkin.skin-toren .body{background:linear-gradient(145deg,#8beaff,#2d6ca8)}.skin-toren .gem,.battleSkin.skin-toren .gem{background:#eaffff;box-shadow:0 0 24px #44dfff}.skin-zeph .cape,.battleSkin.skin-zeph .cape{background:linear-gradient(145deg,#e7f4ff,#4777aa)}.skin-zeph .body,.battleSkin.skin-zeph .body{background:linear-gradient(145deg,#ffffff,#82b4e8)}.skin-zeph .gem,.battleSkin.skin-zeph .gem{background:#f4fbff;box-shadow:0 0 22px #79cfff}.skin-aria .cape,.battleSkin.skin-aria .cape{background:linear-gradient(145deg,#ffdc70,#9d55ff,#38d8ff)}.skin-aria .body,.battleSkin.skin-aria .body{background:linear-gradient(145deg,#fff4b0,#8e6cf0)}.skin-aria .gem,.battleSkin.skin-aria .gem{background:#fff;box-shadow:0 0 26px #ffe36e}.skin-liora-royal .cape,.battleSkin.skin-liora-royal .cape{background:linear-gradient(145deg,#ffd76a,#a92770)}.skin-liora-royal .body,.battleSkin.skin-liora-royal .body{background:linear-gradient(145deg,#fff,#ff8dc7)}.skin-drax-obsidian .cape,.battleSkin.skin-drax-obsidian .cape{background:linear-gradient(145deg,#ff5d2a,#160d1d)}.skin-drax-obsidian .body,.battleSkin.skin-drax-obsidian .body{background:linear-gradient(145deg,#2b2539,#b63224)}.skin-selene-rose .cape,.battleSkin.skin-selene-rose .cape{background:linear-gradient(145deg,#f2a1ff,#4735a3)}.skin-selene-rose .body,.battleSkin.skin-selene-rose .body{background:linear-gradient(145deg,#ffe4ff,#8d68d8)}.skin-toren-storm .cape,.battleSkin.skin-toren-storm .cape{background:linear-gradient(145deg,#b9f8ff,#176a9a)}.skin-toren-storm .body,.battleSkin.skin-toren-storm .body{background:linear-gradient(145deg,#e8ffff,#328ac4)}.skin-zeph-gold .cape,.battleSkin.skin-zeph-gold .cape{background:linear-gradient(145deg,#fff1a0,#b67818)}.skin-zeph-gold .body,.battleSkin.skin-zeph-gold .body{background:linear-gradient(145deg,#fffbe0,#d7a62f)}.skin-aria-cosmic .cape,.battleSkin.skin-aria-cosmic .cape{background:linear-gradient(145deg,#ff75c8,#7048ff,#22d9ff)}.skin-aria-cosmic .body,.battleSkin.skin-aria-cosmic .body{background:linear-gradient(145deg,#ffe0f7,#7f65ed)}.equipment17{margin-top:8px;padding:8px;border:1px solid #7d6695;border-radius:10px;background:#0d101b;font-size:12px;color:#f0cf70} .p15{border-color:#e4a7ff;background:linear-gradient(#4d2b62,#211126)}
+/* Calendrier de l'Avent secret */
+.adventBanner{position:relative;text-align:center;padding:18px 10px;margin:12px 0;background:radial-gradient(ellipse at top,#235a48,#10271f 60%,#10131f);border:1px solid #d8b975;border-radius:16px;color:#fff4d8;overflow:hidden}
+.adventBanner h3{margin:6px 0;font-size:clamp(19px,5vw,28px);letter-spacing:1px}.adventBanner p{margin:8px 0;font-size:13px;line-height:1.5}.adventProgress{height:7px;background:#070e15;border-radius:8px;overflow:hidden;margin:10px 14px 4px}.adventProgress span{display:block;height:100%;background:linear-gradient(90deg,#c59c51,#ffe6a0)}
+.adventGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}.adventGrid .adventDoor{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:86px;min-width:0;padding:6px 2px;border:1px solid #bba067;border-radius:12px;background:linear-gradient(150deg,#70282f,#341a23);color:#fff3d6;text-align:center;box-shadow:inset 0 0 0 2px #ffffff0b}.adventDoor:nth-child(even){background:linear-gradient(145deg,#275443,#142e26)}.adventDoor strong{font-size:20px}.adventDoor small{font-size:10px;line-height:1.2}.adventGrid .adventDoor:disabled{opacity:.7;cursor:default}.adventGrid .adventDoor.ready{border:2px solid #ffe09a;box-shadow:0 0 12px #f4c05d55}.adventGrid .adventDoor.done{background:#1a3031;border-color:#528f7c}.adventGrid .adventDoor.final{background:linear-gradient(145deg,#805d28,#402634);border-color:#f4d68e}.adventGrid .adventDoor.final.done{background:#1a3031}.adventGrid{grid-template-columns:repeat(5,minmax(0,1fr))}.adventDoor.solved{border-color:#8bd6ac}.adventPuzzle{padding:16px;border:1px solid #bba067;border-radius:14px;background:#16251f;margin:10px 0;line-height:1.6}.adventCode{font-size:22px;letter-spacing:2px;color:#ffe09a;overflow-wrap:anywhere}.adventInput{width:100%;min-width:0;padding:12px;background:#0d111c;color:#fff;border:1px solid #bba067;border-radius:10px;margin:8px 0;box-sizing:border-box}.adventFragments{display:flex;justify-content:center;gap:6px;margin:10px 0}.adventFragments b{padding:8px 11px;border:1px solid #bba067;border-radius:8px;color:#ffe09a;background:#142e26}.skin-noel .body,.skin-noel .armor{background:linear-gradient(145deg,#c92f40,#79172b);border-color:#f8e5bc}.skin-noel .cape{background:linear-gradient(145deg,#198a60,#07372e);border:2px solid #f6d284}.skin-noel .head{background:linear-gradient(145deg,#b92d39 0 47%,#fff4db 48% 61%,#562a2a 62%);border-color:#fff0cd}.skin-noel .visor{background:#b9ffe1;box-shadow:0 0 14px #80ffc0}.skin-noel .gem,.skin-noel .mark{background:#ffe28a;box-shadow:0 0 15px #ffd45e}.skin-noel .trim,.skin-noel .shoulder{background:#fff3db}.skin-noel .weapon,.skin-noel .blade{background:repeating-linear-gradient(135deg,#fff5e5 0 7px,#b51f35 7px 14px);box-shadow:0 0 9px #ffe1cb}.skin-noel .aura{background:radial-gradient(ellipse,#7be7bd55,transparent 70%)}.adventFoot{text-align:center;font-size:12px;color:#d6d1c4;margin:10px 0 4px}
+
+
+.skin-kaienWinterRoyal{--fest-main:#a61936;--fest-dark:#240b25;--fest-accent:#ffd56a;--fest-icon:"👑";}
+.skin-aikoWinterRoyal{--fest-main:#e43c63;--fest-dark:#821837;--fest-accent:#fff1eb;--fest-icon:"🍬";}
+.skin-renWinterRoyal{--fest-main:#bb2333;--fest-dark:#541520;--fest-accent:#fff3d4;--fest-icon:"🎅";}
+.skin-miaWinterRoyal{--fest-main:#b8eaff;--fest-dark:#386bb0;--fest-accent:#f8f0ff;--fest-icon:"❄";}
+.skin-soraWinterRoyal{--fest-main:#aa7645;--fest-dark:#352518;--fest-accent:#f8df9a;--fest-icon:"🦌";}
+.skin-yunaWinterRoyal{--fest-main:#a2e0ff;--fest-dark:#243a79;--fest-accent:#eaf9ff;--fest-icon:"❄";}
+.skin-ryoWinterRoyal{--fest-main:#276ab5;--fest-dark:#152346;--fest-accent:#9bf8ff;--fest-icon:"🐉";}
+.skin-kuroWinterRoyal{--fest-main:#5b263e;--fest-dark:#120c20;--fest-accent:#ff8c48;--fest-icon:"🔥";}
+.skin-elaraWinterRoyal{--fest-main:#258457;--fest-dark:#123c30;--fest-accent:#f5d57a;--fest-icon:"🎄";}
+.skin-vexWinterRoyal{--fest-main:#63a638;--fest-dark:#25491c;--fest-accent:#ff626a;--fest-icon:"🎁";}
+.skin-orionWinterRoyal{--fest-main:#e2b544;--fest-dark:#61421b;--fest-accent:#fff4b9;--fest-icon:"🔔";}
+.skin-nyxWinterRoyal{--fest-main:#593e9c;--fest-dark:#171332;--fest-accent:#eacbff;--fest-icon:"🌙";}
+.skin-lioraWinterRoyal{--fest-main:#f6e7d5;--fest-dark:#8e92be;--fest-accent:#ffe699;--fest-icon:"⭐";}
+.skin-draxWinterRoyal{--fest-main:#ed6c34;--fest-dark:#602213;--fest-accent:#ffce76;--fest-icon:"🔥";}
+.skin-seleneWinterRoyal{--fest-main:#a69cc7;--fest-dark:#39395f;--fest-accent:#d4edff;--fest-icon:"🌙";}
+.skin-torenWinterRoyal{--fest-main:#e5f5ff;--fest-dark:#6697af;--fest-accent:#ff8f42;--fest-icon:"☃";}
+.skin-zephWinterRoyal{--fest-main:#2d9fae;--fest-dark:#194a69;--fest-accent:#d7f9fd;--fest-icon:"✦";}
+.skin-ariaWinterRoyal{--fest-main:#f3cd6e;--fest-dark:#7d437f;--fest-accent:#fff8d2;--fest-icon:"★";}
+.skin-brutusWinterRoyal{--fest-main:#9c2941;--fest-dark:#293e78;--fest-accent:#f7c96c;--fest-icon:"♜";}
+.skin-gromWinterRoyal{--fest-main:#b16e3c;--fest-dark:#59321d;--fest-accent:#fff2d3;--fest-icon:"🍪";}
+.skin-kaienNovaElite{--fest-main:#3a4767;--fest-dark:#101323;--fest-accent:#bd91ff;--fest-icon:"☾";}
+.skin-aikoNovaElite{--fest-main:#e030a3;--fest-dark:#311540;--fest-accent:#72faff;--fest-icon:"✦";}
+.skin-renNovaElite{--fest-main:#aebdcb;--fest-dark:#394758;--fest-accent:#e7f8ff;--fest-icon:"◆";}
+.skin-ryoNovaElite{--fest-main:#7f3290;--fest-dark:#211124;--fest-accent:#ff924a;--fest-icon:"♠";}
+.skin-kuroNovaElite{--fest-main:#3358bd;--fest-dark:#111832;--fest-accent:#a5fffb;--fest-icon:"◎";}
+.skin-yunaNovaElite{--fest-main:#148b99;--fest-dark:#152d51;--fest-accent:#acffda;--fest-icon:"◈";}
+.skin-nyxNovaElite{--fest-main:#a22d5f;--fest-dark:#29122e;--fest-accent:#ffb0e0;--fest-icon:"☽";}
+.skin-ariaNovaElite{--fest-main:#793adc;--fest-dark:#2c194c;--fest-accent:#ffe3a1;--fest-icon:"✷";}
+
+.festive-art .body,.festive-art .armor{background:linear-gradient(145deg,var(--fest-main),var(--fest-dark));border-color:var(--fest-accent)}
+.festive-art .cape{background:linear-gradient(155deg,var(--fest-main),var(--fest-dark) 65%);filter:drop-shadow(0 0 3px var(--fest-accent))}
+.festive-art .head{background:linear-gradient(145deg,var(--fest-main),var(--fest-dark));border-color:var(--fest-accent)}
+.festive-art .visor,.festive-art .gem,.festive-art .mark{background:var(--fest-accent);box-shadow:0 0 13px var(--fest-accent)}
+.festive-art .shoulder,.festive-art .trim,.festive-art .sash{background:linear-gradient(90deg,var(--fest-dark),var(--fest-accent),var(--fest-dark))}
+.festive-art .blade,.festive-art .weapon{background:linear-gradient(90deg,var(--fest-main),var(--fest-accent),var(--fest-main));color:var(--fest-accent);box-shadow:0 0 9px var(--fest-accent)}
+.festive-art .weapon2{color:var(--fest-accent)}
+.festive-art .aura{background:radial-gradient(ellipse,var(--fest-main),transparent 70%);opacity:.65}
+.festive-art .head:after{content:var(--fest-icon);position:absolute;top:-14px;left:50%;transform:translateX(-50%);font-size:19px;z-index:9;filter:drop-shadow(0 0 5px var(--fest-accent));white-space:nowrap}
+.festive-crown .horn,.festive-crystal .horn,.festive-antler .horn,.festive-hat .horn,.festive-halo .horn{opacity:1;background:var(--fest-accent);z-index:3}
+.festive-crown .horn{clip-path:polygon(0 100%,0 25%,26% 55%,50% 0,74% 55%,100% 25%,100% 100%)}
+.festive-crystal .horn{clip-path:polygon(0 100%,12% 12%,33% 70%,50% 0,67% 70%,88% 12%,100% 100%)}
+.festive-antler .horn{height:35px;top:-5px;clip-path:polygon(0 0,18% 25%,12% 48%,35% 80%,50% 100%,65% 80%,88% 48%,82% 25%,100% 0,95% 65%,80% 100%,20% 100%,5% 65%)}
+.festive-hat .horn{clip-path:polygon(0 100%,20% 40%,70% 0,100% 100%);background:linear-gradient(var(--fest-main) 65%,var(--fest-accent) 66%)}
+.festive-halo .horn{height:16px;top:-2px;border:3px solid var(--fest-accent);border-radius:50%;background:transparent;clip-path:none;box-shadow:0 0 8px var(--fest-accent)}
+.festive-stripe .weapon,.festive-stripe .blade{background:repeating-linear-gradient(135deg,var(--fest-main) 0 7px,var(--fest-accent) 7px 14px)}
+.christmasShop{background:linear-gradient(135deg,#183c2c,#451c2c);padding:14px;border:1px solid #d7ad61;border-radius:14px;margin:12px 0;color:#fff1d1}.christmasShop h3{margin:4px 0 10px;color:#ffe09a}.christmasShop .skinGrid{margin-top:12px}
+
+.skin-kaienChest{--fest-main:#e27222;--fest-dark:#351019;--fest-accent:#ffe58a;--fest-icon:"🔥"}
+.skin-aikoChest{--fest-main:#c83484;--fest-dark:#3a123b;--fest-accent:#ffe3a9;--fest-icon:"🌸"}
+.skin-renChest{--fest-main:#1c996c;--fest-dark:#102c28;--fest-accent:#e5ff85;--fest-icon:"💎"}
+.skin-nyxChest{--fest-main:#a21739;--fest-dark:#20112c;--fest-accent:#ffc859;--fest-icon:"🌘"}
+.skin-azure .body,.skin-azure .head,.skin-azure .armor{background:linear-gradient(145deg,#21c6bb,#31205f 52%,#b82975);border-color:#fdd077}.skin-azure .cape{background:linear-gradient(145deg,#fa497a,#41227c 60%,#10aab1)}.skin-azure .visor,.skin-azure .gem{background:#ffe18a;box-shadow:0 0 13px #ffb856}.skin-azure .shoulder,.skin-azure .sash,.skin-azure .blade{background:linear-gradient(90deg,#7a277c,#ffdd85,#14d5bd)}
+.skin-frost .body,.skin-frost .head,.skin-frost .armor{background:linear-gradient(145deg,#f8e5ff,#6d78b7 50%,#302657);border-color:#f8b9cf}.skin-frost .cape{background:linear-gradient(145deg,#f1afce,#6353a3,#1b5267)}.skin-frost .blade{background:linear-gradient(#fff7c4,#eaa6f1,#37c9bc)}
+
+</style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
 <div id="app">
 <section id="loading" class="screen active"><div class="loadLogo">SHADOW</div><div class="loadSub">LEGACY</div><div class="loader"><i></i></div><div class="tiny">Chargement de l'ombre…</div></section>
-<section id="menu" class="screen"><div id="menuBg"></div><div class="spacer"></div><div class="logo">SHADOW<br>LEGACY</div><div class="sub">LE DESTIN SE RÉVEILLE</div><div class="menuStats" id="menuStats"></div><div class="menuBtns"><button class="gold" onclick="openCharacters('launch')">▶ JOUER</button><button onclick="openShop()">🛒 BOUTIQUE</button><button onclick="openCharacters()">👥 PERSONNAGES</button><button onclick="openScores()">🏆 CLASSEMENT</button><button onclick="openJournal()">💬 JOURNAL & SUCCÈS</button><button onclick="openDailyRewards()">🎁 RÉCOMPENSES</button><button onclick="openSettings()">⚙ RÉGLAGES</button><button onclick="openAccount()">☁️ COMPTE</button></div><div class="tiny">V26 • dégâts entiers + 25 mondes + 5 skins premium minimum par personnage</div></section>
+<section id="menu" class="screen"><div id="menuBg"></div><div class="spacer"></div><div class="logo">SHADOW<br>LEGACY</div><div class="sub">LE DESTIN SE RÉVEILLE</div><div class="menuStats" id="menuStats"></div><div id="autoSaveStatus" class="tiny" role="status" style="margin:0 0 10px;color:#a6e3b0">💾 Sauvegarde automatique activée</div><div class="menuBtns"><button class="gold" onclick="openCharacters('launch')">▶ JOUER</button><button onclick="openShop()">🛒 BOUTIQUE</button><button onclick="openCharacters()">👥 PERSONNAGES</button><button onclick="openScores()">🏆 CLASSEMENT</button><button onclick="openJournal()">💬 JOURNAL & SUCCÈS</button><button onclick="openDailyRewards()">🎁 RÉCOMPENSES</button><button onclick="openSettings()">⚙ RÉGLAGES</button><button onclick="openAccount()">☁️ COMPTE</button></div><div class="tiny">V26 • dégâts entiers + 25 mondes + 5 skins premium minimum par personnage</div></section>
 <section id="worldmap" class="screen"><div class="panel"><div class="row" style="justify-content:space-between"><div><h2 style="margin:0">🗺️ Carte des mondes</h2><p class="muted" style="margin:5px 0 0">Choisis un monde. Ses 5 chapitres apparaissent seulement quand tu l’ouvres.</p></div><div class="row"><button onclick="show('menu')">Retour</button><button onclick="openCharacters('map')">👥 Personnages</button></div></div><div class="notice tiny">🎮 Personnage actuel : <b id="mapCharacterName"></b> — change-le ici avant de lancer un chapitre.</div><div id="worldMapBody" class="worldMap" style="margin-top:14px"></div></div></section>
 <section id="characters" class="screen"><div class="panel characterPanel"><div class="characterTopBar"><div class="row" style="justify-content:space-between"><div><h2 style="margin:0">👥 Personnages</h2><p class="muted" style="margin:5px 0 0">Choisis ton personnage ici avant de jouer. Le bouton Retour reste accessible même quand tu fais défiler la liste.</p></div><div class="row"><button id="characterBackBtn" onclick="characterBack()">↩ Retour</button><button class="gold" onclick="characterContinue()">▶ JOUER</button></div></div></div><div id="characterSummary" class="notice"></div><div class="characterFilters"><span class="filterLabel">CATÉGORIE :</span><button class="filterBtn active" data-stat="hp" onclick="setCharacterSort('hp')">❤️ PV</button><button class="filterBtn" data-stat="atk" onclick="setCharacterSort('atk')">⚔️ Attaque</button><button class="filterBtn" data-stat="resistance" onclick="setCharacterSort('resistance')">🛡️ Résistance</button><button class="filterBtn" data-stat="crit" onclick="setCharacterSort('crit')">🎯 Critique</button><button class="filterBtn" data-stat="control" onclick="setCharacterSort('control')">🌀 Contrôle</button><button class="filterBtn" data-stat="level" onclick="setCharacterSort('level')">⚡ Niveau</button><button class="filterBtn" onclick="toggleCharacterSortDirection()" id="characterSortDirection">↓ PLUS</button></div><div id="characterSortInfo" class="tiny muted" style="margin:-5px 0 10px">Tri : plus de PV en premier</div><div id="characterGrid" class="characterGrid"></div></div></section>
 <section id="story" class="screen"><div class="panel"><div class="storyArt" id="storyArt">🌑</div><div class="storyTitle" id="storyTitle"></div><p class="storyText" id="storyText"></p><div class="row" style="justify-content:center"><button class="gold" onclick="nextStory()">CONTINUER</button></div></div></section>
@@ -600,8 +661,46 @@ for(let w=0;w<25;w++){
   }
 }
 
-let save=loadSave();
-if(save.v14SkinsReset)localStorage.setItem('shadowLegacyV10',JSON.stringify(save));
+let save;
+const LOCAL_SAVE_KEY='shadowLegacyV10', LOCAL_BACKUP_KEY='shadowLegacyV10Backup', LOCAL_SAVE_TIME='shadowLegacyV10SavedAt';
+let lastLocalSnapshot=null, lastLocalSaveAt=0, localSaveError=false, autoSaveTimer=null;
+function validLocalSnapshot(raw){
+  if(!raw)return null;
+  try{const data=JSON.parse(raw);return data&&typeof data==='object'&&!Array.isArray(data)&&Number.isFinite(data.gold)&&Array.isArray(data.completedChapters)?data:null;}catch(e){return null;}
+}
+function readLocalProgress(){
+  for(const key of [LOCAL_SAVE_KEY,'shadowLegacyV9',LOCAL_BACKUP_KEY,'shadowLegacyV8','shadowLegacyV7']){
+    try{const raw=localStorage.getItem(key), data=validLocalSnapshot(raw);if(data){if(key===LOCAL_SAVE_KEY)lastLocalSnapshot=raw;lastLocalSaveAt=Number(localStorage.getItem(LOCAL_SAVE_TIME))||0;return data;}}catch(e){localSaveError=true;}
+  }
+  return {};
+}
+function refreshSaveStatus(){
+  const message=localSaveError?'⚠️ Sauvegarde locale indisponible':lastLocalSaveAt?'💾 Sauvegarde automatique • '+new Date(lastLocalSaveAt).toLocaleTimeString('fr-CH',{hour:'2-digit',minute:'2-digit',second:'2-digit'}):'💾 Sauvegarde automatique activée';
+  for(const id of ['autoSaveStatus','autoSaveSettingsStatus']){const el=document.getElementById(id);if(el){el.textContent=message;el.style.color=localSaveError?'#ffab91':'#a6e3b0';}}
+}
+function saveLocalProgress(force=false){
+  if(!save)return false;
+  try{
+    const snapshot=JSON.stringify(save);
+    if(!force&&!localSaveError&&snapshot===lastLocalSnapshot&&localStorage.getItem(LOCAL_SAVE_KEY)===snapshot)return true;
+    const previous=localStorage.getItem(LOCAL_SAVE_KEY);
+    // Keep the previous valid state; never replace a backup with corrupted JSON.
+    if(previous!==snapshot&&validLocalSnapshot(previous)){try{localStorage.setItem(LOCAL_BACKUP_KEY,previous);}catch(e){}}
+    localStorage.setItem(LOCAL_SAVE_KEY,snapshot);
+    lastLocalSnapshot=snapshot;lastLocalSaveAt=Date.now();localSaveError=false;
+    try{localStorage.setItem('shadowLegacyV9',snapshot);localStorage.setItem(LOCAL_SAVE_TIME,String(lastLocalSaveAt));}catch(e){}
+    refreshSaveStatus();return true;
+  }catch(e){localSaveError=true;refreshSaveStatus();return false;}
+}
+function manualLocalSave(){const ok=saveLocalProgress(true);showToast(ok?'💾 Progression sauvegardée !':'⚠️ Sauvegarde impossible : vérifie le stockage du navigateur.');}
+function startLocalAutosave(){
+  if(autoSaveTimer!==null)return;
+  autoSaveTimer=setInterval(()=>saveLocalProgress(),5000);
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')saveLocalProgress();});
+  window.addEventListener('pagehide',()=>saveLocalProgress());
+  window.addEventListener('blur',()=>saveLocalProgress());
+  refreshSaveStatus();
+}
 let state={openWorld:0,chapter:0,enemyIndex:0,enemy:null,selected:'kaien',storyStep:0,cutsceneStep:0,mode:'intro',busy:false,finished:false,lastFrame:0,cd:{1:0,7:0,9:0,11:0,15:0,20:0,heal:0},enemyTimer:null,attackReadyAt:0,score:0};
 const UPGRADE_COSTS={2:100,3:180,4:280,5:420,6:650,7:900,8:1200,9:1500,10:1900,11:2300,12:2800,13:3400,14:4000,15:4700,16:5500,17:6500,18:7500,19:8500,20:17670};
 const MAX_CHARACTER_LEVEL=20;
@@ -614,13 +713,12 @@ const TOTAL_PERMANENT_SPEND=2600000;
 const COMBAT_GOLD_TOTAL=154100;
 const TOTAL_CHAPTER_GOLD=TOTAL_PERMANENT_SPEND-350-COMBAT_GOLD_TOTAL;
 function chapterCompletionReward(index){const n=chapters.length;return Math.round(TOTAL_CHAPTER_GOLD*(index+1)/n)-Math.round(TOTAL_CHAPTER_GOLD*index/n)}
-function defaultSave(){return {gold:350,selected:'kaien',skin:'default',skins:{default:true,aikoBase:true,renBase:true,miaBase:true,soraBase:true,yunaBase:true,ryoBase:true,kuroBase:true,elaraBase:true,vexBase:true,orionBase:true,nyxBase:true,lioraBase:true,draxBase:true,seleneBase:true,torenBase:true,zephBase:true,ariaBase:true,brutusBase:true,gromBase:true},potions:2,completedChapters:[],wins:0,defeats:0,bestScore:0,settings:{music:true,sfx:true,vibration:true},friends:['Ami_ombre'],history:[],activityLog:[{text:'Bienvenue dans SHADOW LEGACY ! Ton journal de progression est prêt.',type:'system',time:Date.now()}],achievements:{world1:false,world2:false,world3:false,world4:false,world5:false,world6:false,world7:false,world8:false,world9:false,world10:false,world11:false,world12:false,world13:false,world14:false,world15:false,world16:false,world17:false,world18:false,world19:false,world20:false,world21:false,world22:false,world23:false,world24:false,world25:false,chapters10:false,chapters25:false,chapters50:false,chapters100:false,chapters125:false,level12:false,level17:false,level20:false,equipment17:false,firstSkin:false,tenSkins:false,gold10000:false},cloudEmail:'',characterSkins:{kaien:'default',aiko:'aikoBase',ren:'renBase',mia:'miaBase',sora:'soraBase',yuna:'yunaBase',ryo:'ryoBase',kuro:'kuroBase',elara:'elaraBase',vex:'vexBase',orion:'orionBase',nyx:'nyxBase',liora:'lioraBase',drax:'draxBase',selene:'seleneBase',toren:'torenBase',zeph:'zephBase',aria:'ariaBase',brutus:'brutusBase',grom:'gromBase'},characterLevels:freshCharacterLevels(),characterUnlocked:freshCharacterUnlocks(),characterPowers:freshCharacterPowers(),characterTalents:freshCharacterTalents(),characterEquipment:freshCharacterEquipment(),v14SkinsReset:false,dailyClaimDate:'',dailyStreak:0}}
+function defaultSave(){return {gold:350,selected:'kaien',skin:'default',skins:{default:true,aikoBase:true,renBase:true,miaBase:true,soraBase:true,yunaBase:true,ryoBase:true,kuroBase:true,elaraBase:true,vexBase:true,orionBase:true,nyxBase:true,lioraBase:true,draxBase:true,seleneBase:true,torenBase:true,zephBase:true,ariaBase:true,brutusBase:true,gromBase:true},potions:2,completedChapters:[],wins:0,defeats:0,bestScore:0,settings:{music:true,sfx:true,vibration:true},friends:['Ami_ombre'],history:[],activityLog:[{text:'Bienvenue dans SHADOW LEGACY ! Ton journal de progression est prêt.',type:'system',time:Date.now()}],achievements:{world1:false,world2:false,world3:false,world4:false,world5:false,world6:false,world7:false,world8:false,world9:false,world10:false,world11:false,world12:false,world13:false,world14:false,world15:false,world16:false,world17:false,world18:false,world19:false,world20:false,world21:false,world22:false,world23:false,world24:false,world25:false,chapters10:false,chapters25:false,chapters50:false,chapters100:false,chapters125:false,level12:false,level17:false,level20:false,equipment17:false,firstSkin:false,tenSkins:false,gold10000:false},cloudEmail:'',characterSkins:{kaien:'default',aiko:'aikoBase',ren:'renBase',mia:'miaBase',sora:'soraBase',yuna:'yunaBase',ryo:'ryoBase',kuro:'kuroBase',elara:'elaraBase',vex:'vexBase',orion:'orionBase',nyx:'nyxBase',liora:'lioraBase',drax:'draxBase',selene:'seleneBase',toren:'torenBase',zeph:'zephBase',aria:'ariaBase',brutus:'brutusBase',grom:'gromBase'},characterLevels:freshCharacterLevels(),characterUnlocked:freshCharacterUnlocks(),characterPowers:freshCharacterPowers(),characterTalents:freshCharacterTalents(),characterEquipment:freshCharacterEquipment(),v14SkinsReset:false,dailyClaimDate:'',dailyStreak:0,adventClaims:{},adventSolved:{},adventAdminClaims:{}}}
 function upgradeCost(nextLevel){return UPGRADE_COSTS[nextLevel]||5500}
 function charLevel(id=save.selected){return Math.max(1,Number(save.characterLevels?.[id]||1))}
 function isCharUnlocked(id){return !!save.characterUnlocked?.[id]}
 function loadSave(){try{
-  const raw=localStorage.getItem('shadowLegacyV10')||localStorage.getItem('shadowLegacyV9')||localStorage.getItem('shadowLegacyV8')||localStorage.getItem('shadowLegacyV7');
-  const x=raw?JSON.parse(raw):{};const d=defaultSave();
+  const x=readLocalProgress();const d=defaultSave();
   const levels=Object.assign(d.characterLevels,x.characterLevels||{});
   if(x.powerLevel&&(!x.characterLevels||!x.characterLevels[x.selected||'kaien'])) levels[x.selected||'kaien']=Math.max(1,Math.min(MAX_CHARACTER_LEVEL,Number(x.powerLevel)));
   const unlocked=Object.assign(d.characterUnlocked,x.characterUnlocked||{});unlocked.kaien=true;unlocked.aiko=true;unlocked.ren=true;
@@ -631,14 +729,14 @@ function loadSave(){try{
   const characterSkins=Object.assign(d.characterSkins,x.characterSkins||{});Object.keys(d.characterSkins).forEach(id=>{characterSkins[id]=characterSkins[id]||d.characterSkins[id]});
   const skins=Object.assign({},d.skins,x.skins||{});
   // Une seule fois : on efface les anciens achats de skins payants qui avaient été attribués par erreur.
-  if(!x.v14SkinsReset){Object.keys(skins).forEach(id=>{if(id!=='default'&&!id.endsWith('Base'))skins[id]=false});Object.keys(d.characterSkins).forEach(id=>characterSkins[id]=d.characterSkins[id]);x.v14SkinsReset=true}
+  x.v14SkinsReset=true;
   Object.keys(d.skins).filter(id=>id==='default'||id.endsWith('Base')).forEach(id=>skins[id]=true);
   // Répare les anciennes sauvegardes : les skins équipés doivent appartenir au bon personnage et être possédés.
   Object.keys(d.characterSkins).forEach(id=>{const sid=characterSkins[id];if(!sid||!skinPack[sid]||skinPack[sid].owner!==id||(!skinPack[sid].base&&!skins[sid]))characterSkins[id]=baseSkinFor(id)});
   Object.keys(chars).forEach(id=>{const base=baseSkinFor(id);if(skins[base]===undefined)skins[base]=true;if(!characterSkins[id])characterSkins[id]=base});
   return Object.assign(d,x,{settings:Object.assign(d.settings,x.settings||{}),skins,characterSkins,completedChapters:Array.isArray(x.completedChapters)?x.completedChapters:[],potions:Number.isFinite(x.potions)?Math.max(0,Math.floor(x.potions)):2,characterLevels:levels,characterUnlocked:unlocked,characterPowers:powers,characterTalents:talents,characterEquipment:equipment,activityLog:Array.isArray(x.activityLog)?x.activityLog:d.activityLog,achievements:Object.assign(d.achievements,x.achievements||{}),dailyClaimDate:typeof x.dailyClaimDate==='string'?x.dailyClaimDate:'',dailyStreak:Number.isFinite(x.dailyStreak)?Math.max(0,Math.floor(x.dailyStreak)):0,v14SkinsReset:true,skinSystemVersion:2});
 }catch(e){return defaultSave()}}
-function persist(){localStorage.setItem('shadowLegacyV10',JSON.stringify(save));localStorage.setItem('shadowLegacyV9',JSON.stringify(save));updateMenu();cloudAutosave()}
+function persist(){saveLocalProgress();updateMenu();cloudAutosave()}
 function baseSkinFor(id){const key=id==='kaien'?'default':id+'Base';return skinPack?.[key]?key:'default'}
 function equippedSkinFor(id=save.selected){const map=save.characterSkins||{};const sid=map[id];if(sid&&skinPack?.[sid]&&skinPack[sid].owner===id&&(skinPack[sid].base||save.skins?.[sid]))return sid;return baseSkinFor(id)}
 function stats(key=save.selected){const c=chars[key]||chars.kaien;const p=charLevel(key);const t=save.characterTalents?.[key]||{};let maxHP=Math.round(c.baseHP+(p-1)*c.hpStep),atk=Math.round((c.baseAtk+(p-1)*c.atkStep)*10)/10,reduction=c.reduction||0,control=c.control||0,healBonus=c.healBonus||0;if(p>=15){atk=Math.round(atk*1.08*10)/10;maxHP+=35}if(p>=20){atk=Math.round(atk*1.12*10)/10;maxHP+=60}if(save.characterEquipment?.[key]){atk=Math.round(atk*1.10*10)/10;maxHP+=55;reduction+=.05}if(t[8]==='shield')maxHP+=14;if(t[8]==='resistance')reduction+=.08;if(t[8]==='heal')healBonus+=.12;if(t[10]==='shield')maxHP+=18;if(t[10]==='resistance')reduction+=.10;if(t[10]==='heal')healBonus+=.15;return {maxHP,atk,crit:c.crit||0,reduction:Math.min(.65,reduction),control,healBonus}}
@@ -653,7 +751,7 @@ function characterSkinPanel(id){
   const items=[base,...ownedSkins.map(([sid])=>sid)].filter((v,i,a)=>a.indexOf(v)===i).map(sid=>{
     const x=skinPack[sid]; if(!x)return '';
     const owned=!!save.skins?.[sid]||x.base; const equipped=current===sid;
-    const action=equipped?'<button class="gold" disabled>✓ ÉQUIPÉ</button>':owned?`<button class="purple" onclick="equipSkin('${sid}')">ÉQUIPER</button>`:`<button class="purple" onclick="buySkin('${sid}',${x.price})">💰 ${x.price.toLocaleString('fr-FR')} • ACHETER</button>`;
+    const action=equipped?'<button class="gold" disabled>✓ ÉQUIPÉ</button>':owned?`<button class="purple" onclick="equipSkin('${sid}')">ÉQUIPER</button>`:x.chestOnly?'<button disabled>🎁 Coffres uniquement</button>':x.eventOnly?'<button disabled>🎄 Avent uniquement</button>':`<button class="purple" onclick="buySkin('${sid}',${x.price})">💰 ${x.price.toLocaleString('fr-FR')} • ACHETER</button>`;
     return `<div class="characterSkinItem ${equipped?'equipped':''}"><div class="skinMini">${x.base?'⭐':'🎨'} <b>${x.name}</b></div>${action}</div>`;
   }).join('');
   return `<details class="characterSkinTab" ${current!==base?'open':''}><summary>🎨 Skins du personnage • ${skinPack[current]?.name||'Base'}</summary><div class="characterSkinGrid">${items}</div></details>`;
@@ -855,16 +953,31 @@ function winEnemy(){
     setTimeout(()=>{if(Math.random()<0.25)openGift(false);else nextEnemy()},700);
   }
 }
+// Drop table: 0.01% admin jackpot, 2% exclusive skin, 10% premium gold,
+// 35% standard gold, 12% score, 40.99% potions. Same odds for every chest.
+function rollChestReward(isBoss=false,roll=Math.random()){
+  if(roll<0.0001){
+    if(!save.chestAdminCode){const n=new Uint32Array(2);crypto.getRandomValues(n);save.chestAdminCode='SHADOW-'+Array.from(n,x=>x.toString(16).padStart(8,'0')).join('').toUpperCase();}
+    return {text:'👑 JACKPOT ADMIN — code personnel gagné !',code:save.chestAdminCode};
+  }
+  if(roll<0.0201){
+    const available=Object.keys(skinPack).filter(id=>skinPack[id].chestOnly&&!save.skins[id]);
+    if(available.length){const id=available[Math.floor(Math.random()*available.length)];save.skins[id]=true;return {text:'🎨 Skin exclusif : '+skinPack[id].name};}
+    save.gold+=5000;return {text:'💎 Collection complète : +5 000 pièces'};
+  }
+  if(roll<0.1201){const n=isBoss?2500:1500;save.gold+=n;return {text:'💎 Trésor rare : +'+n+' pièces'};}
+  if(roll<0.4701){const n=isBoss?750:350;save.gold+=n;return {text:'💰 +'+n+' pièces'};}
+  if(roll<0.5901){const n=isBoss?1500:600;state.score+=n;save.bestScore=Math.max(save.bestScore,state.score);return {text:'⭐ +'+n+' points de score'};}
+  const n=isBoss?2:1;save.potions+=n;return {text:'🧪 +'+n+' potion(s)'};
+}
 function openGift(isBoss=false){
   state.busy=false;$('chest').classList.add('show');
   showToast(isBoss?'🎁 Cadeau garanti du boss !':'🎁 Cadeau trouvé !');
   $('chest').onclick=()=>{
     if(!$('chest').classList.contains('show'))return;
     $('chest').classList.remove('show');
-    if(isBoss){save.potions++;showToast(`🎁 Cadeau du boss : +1 potion • ${save.potions} au total`)}
-    else if(Math.random()<0.82){save.potions++;showToast(`🧪 Cadeau : +1 potion • ${save.potions} au total`)}
-    else {showToast('💎 Gros cadeau : bonus de score !')}
-    checkAchievements();persist();
+    const reward=rollChestReward(isBoss);addActivity(reward.text,'achievement');checkAchievements();persist();showToast(reward.text);
+    if(reward.code){alert('JACKPOT ADMIN !\nTon code personnel : '+reward.code+'\nTu peux le retrouver dans ton journal.');}
     setTimeout(()=>isBoss?bossVictory():nextEnemy(),900);
   }
 }
@@ -889,6 +1002,40 @@ const specialPowerData={
   20:{name:'Ultime absolue',icon:'💥',cost:6605,desc:'Attaque ultime de chaque personnage. Disponible et achetable au niveau 20.'}
 };
 const skinPack={
+  kaienChest:{"name": "Kaien — Phénix d’or", "price": 0, "cls": "skin-kaienChest festive-art festive-crown", "owner": "kaien", "rarity": "EXCLUSIF COFFRE", "chestOnly": true},
+  aikoChest:{"name": "Aiko — Sakura astrale", "price": 0, "cls": "skin-aikoChest festive-art festive-halo", "owner": "aiko", "rarity": "EXCLUSIF COFFRE", "chestOnly": true},
+  renChest:{"name": "Ren — Titan émeraude", "price": 0, "cls": "skin-renChest festive-art festive-crystal", "owner": "ren", "rarity": "EXCLUSIF COFFRE", "chestOnly": true},
+  nyxChest:{"name": "Nyx — Éclipse rubis", "price": 0, "cls": "skin-nyxChest festive-art festive-antler", "owner": "nyx", "rarity": "EXCLUSIF COFFRE", "chestOnly": true},
+
+  kaienWinterRoyal:{"name": "Kaien — Empereur du solstice", "price": 100000, "cls": "skin-kaienWinterRoyal festive-art festive-crown", "owner": "kaien", "rarity": "NOËL • ULTIME", "christmas": true},
+  aikoWinterRoyal:{"name": "Aiko — Lame du sucre d’orge", "price": 18500, "cls": "skin-aikoWinterRoyal festive-art festive-stripe", "owner": "aiko", "rarity": "NOËL • Légendaire", "christmas": true},
+  renWinterRoyal:{"name": "Ren — Bastion du Père Noël", "price": 32000, "cls": "skin-renWinterRoyal festive-art festive-hat", "owner": "ren", "rarity": "NOËL • Légendaire", "christmas": true},
+  miaWinterRoyal:{"name": "Mia — Fée des neiges", "price": 28000, "cls": "skin-miaWinterRoyal festive-art festive-crystal", "owner": "mia", "rarity": "NOËL • Légendaire", "christmas": true},
+  soraWinterRoyal:{"name": "Sora — Archer des rennes", "price": 26000, "cls": "skin-soraWinterRoyal festive-art festive-antler", "owner": "sora", "rarity": "NOËL • Légendaire", "christmas": true},
+  yunaWinterRoyal:{"name": "Yuna — Reine du blizzard", "price": 75000, "cls": "skin-yunaWinterRoyal festive-art festive-crystal", "owner": "yuna", "rarity": "NOËL • ULTIME", "christmas": true},
+  ryoWinterRoyal:{"name": "Ryo — Dragon de l’hiver éternel", "price": 90000, "cls": "skin-ryoWinterRoyal festive-art festive-antler", "owner": "ryo", "rarity": "NOËL • ULTIME", "christmas": true},
+  kuroWinterRoyal:{"name": "Kuro — Krampus des ombres", "price": 68000, "cls": "skin-kuroWinterRoyal festive-art festive-antler", "owner": "kuro", "rarity": "NOËL • Mythique", "christmas": true},
+  elaraWinterRoyal:{"name": "Elara — Souveraine des sapins", "price": 42000, "cls": "skin-elaraWinterRoyal festive-art festive-crown", "owner": "elara", "rarity": "NOËL • Légendaire", "christmas": true},
+  vexWinterRoyal:{"name": "Vex — Lutin malicieux", "price": 18000, "cls": "skin-vexWinterRoyal festive-art festive-hat", "owner": "vex", "rarity": "NOËL • Légendaire", "christmas": true},
+  orionWinterRoyal:{"name": "Orion — Chevalier des cloches d’or", "price": 58000, "cls": "skin-orionWinterRoyal festive-art festive-crown", "owner": "orion", "rarity": "NOËL • Mythique", "christmas": true},
+  nyxWinterRoyal:{"name": "Nyx — Minuit de Noël", "price": 65000, "cls": "skin-nyxWinterRoyal festive-art festive-crystal", "owner": "nyx", "rarity": "NOËL • Mythique", "christmas": true},
+  lioraWinterRoyal:{"name": "Liora — Ange de la nuit sacrée", "price": 54000, "cls": "skin-lioraWinterRoyal festive-art festive-halo", "owner": "liora", "rarity": "NOËL • Mythique", "christmas": true},
+  draxWinterRoyal:{"name": "Drax — Braise de la cheminée", "price": 38000, "cls": "skin-draxWinterRoyal festive-art festive-stripe", "owner": "drax", "rarity": "NOËL • Légendaire", "christmas": true},
+  seleneWinterRoyal:{"name": "Selene — Lune de décembre", "price": 48000, "cls": "skin-seleneWinterRoyal festive-art festive-halo", "owner": "selene", "rarity": "NOËL • Mythique", "christmas": true},
+  torenWinterRoyal:{"name": "Toren — Titan bonhomme de neige", "price": 35000, "cls": "skin-torenWinterRoyal festive-art festive-hat", "owner": "toren", "rarity": "NOËL • Légendaire", "christmas": true},
+  zephWinterRoyal:{"name": "Zeph — Messager du pôle Nord", "price": 30000, "cls": "skin-zephWinterRoyal festive-art festive-halo", "owner": "zeph", "rarity": "NOËL • Légendaire", "christmas": true},
+  ariaWinterRoyal:{"name": "Aria — Étoile de Bethléem", "price": 80000, "cls": "skin-ariaWinterRoyal festive-art festive-halo", "owner": "aria", "rarity": "NOËL • ULTIME", "christmas": true},
+  brutusWinterRoyal:{"name": "Brutus — Casse-Noisette impérial", "price": 46000, "cls": "skin-brutusWinterRoyal festive-art festive-hat", "owner": "brutus", "rarity": "NOËL • Mythique", "christmas": true},
+  gromWinterRoyal:{"name": "Grom — Golem de pain d’épices", "price": 24000, "cls": "skin-gromWinterRoyal festive-art festive-stripe", "owner": "grom", "rarity": "NOËL • Légendaire", "christmas": true},
+  kaienNovaElite:{"name": "Kaien — Samouraï du néant", "price": 42000, "cls": "skin-kaienNovaElite festive-art festive-crown", "owner": "kaien", "rarity": "Légendaire", "eliteCollection": true},
+  aikoNovaElite:{"name": "Aiko — Lame cybernétique", "price": 32000, "cls": "skin-aikoNovaElite festive-art festive-crystal", "owner": "aiko", "rarity": "Légendaire", "eliteCollection": true},
+  renNovaElite:{"name": "Ren — Sentinelle de platine", "price": 45000, "cls": "skin-renNovaElite festive-art festive-crown", "owner": "ren", "rarity": "Mythique", "eliteCollection": true},
+  ryoNovaElite:{"name": "Ryo — Dragon du chaos", "price": 65000, "cls": "skin-ryoNovaElite festive-art festive-antler", "owner": "ryo", "rarity": "Mythique", "eliteCollection": true},
+  kuroNovaElite:{"name": "Kuro — Spectre quantique", "price": 58000, "cls": "skin-kuroNovaElite festive-art festive-halo", "owner": "kuro", "rarity": "Mythique", "eliteCollection": true},
+  yunaNovaElite:{"name": "Yuna — Sirène abyssale", "price": 36000, "cls": "skin-yunaNovaElite festive-art festive-crystal", "owner": "yuna", "rarity": "Légendaire", "eliteCollection": true},
+  nyxNovaElite:{"name": "Nyx — Impératrice de l’éclipse", "price": 70000, "cls": "skin-nyxNovaElite festive-art festive-crown", "owner": "nyx", "rarity": "Mythique", "eliteCollection": true},
+  ariaNovaElite:{"name": "Aria — Nova primordiale", "price": 85000, "cls": "skin-ariaNovaElite festive-art festive-halo", "owner": "aria", "rarity": "Mythique", "eliteCollection": true},
+  kaienNoel:{name:'Kaien — Gardien de Noël',price:0,cls:'skin-noel',owner:'kaien',rarity:'EXCLUSIF NOËL',eventOnly:true},
   default:{name:'Kaien — Ombre originelle',price:0,cls:'skin-default',owner:'kaien',rarity:'Base',base:true},
   aikoBase:{name:'Aiko — Lame lunaire',price:0,cls:'skin-aiko',owner:'aiko',rarity:'Base',base:true},renBase:{name:'Ren — Bastion runique',price:0,cls:'skin-ren',owner:'ren',rarity:'Base',base:true},miaBase:{name:'Mia — Oracle cristalline',price:0,cls:'skin-mia',owner:'mia',rarity:'Base',base:true},soraBase:{name:'Sora — Archer céleste',price:0,cls:'skin-sora',owner:'sora',rarity:'Base',base:true},yunaBase:{name:'Yuna — Gardienne du givre',price:0,cls:'skin-yuna',owner:'yuna',rarity:'Base',base:true},ryoBase:{name:'Ryo — Héritier draconique',price:0,cls:'skin-ryo',owner:'ryo',rarity:'Base',base:true},kuroBase:{name:'Kuro — Voyageur du Néant',price:0,cls:'skin-kuro',owner:'kuro',rarity:'Base',base:true},elaraBase:{name:'Elara — Druidesse astrale',price:0,cls:'skin-elara',owner:'elara',rarity:'Base',base:true},vexBase:{name:'Vex — Trickster spectral',price:0,cls:'skin-vex',owner:'vex',rarity:'Base',base:true},orionBase:{name:'Orion — Paladin solaire',price:0,cls:'skin-orion',owner:'orion',rarity:'Base',base:true},nyxBase:{name:'Nyx — Spectre de lune',price:0,cls:'skin-nyx',owner:'nyx',rarity:'Base',base:true},lioraBase:{name:'Liora — Oracle céleste',price:0,cls:'skin-liora',owner:'liora',rarity:'Base',base:true},draxBase:{name:'Drax — Guerrier infernal',price:0,cls:'skin-drax',owner:'drax',rarity:'Base',base:true},seleneBase:{name:'Selene — Prêtresse lunaire',price:0,cls:'skin-selene',owner:'selene',rarity:'Base',base:true},torenBase:{name:'Toren — Colosse tempête',price:0,cls:'skin-toren',owner:'toren',rarity:'Base',base:true},zephBase:{name:'Zeph — Archer céleste',price:0,cls:'skin-zeph',owner:'zeph',rarity:'Base',base:true},ariaBase:{name:'Aria — Héroïne cosmique',price:0,cls:'skin-aria',owner:'aria',rarity:'Base',base:true},
   crimson:{name:'Kaien — Ronin écarlate',price:700,cls:'skin-crimson',owner:'kaien',rarity:'Rare'},azure:{name:'Aiko — Tempête néon',price:1100,cls:'skin-azure',owner:'aiko',rarity:'Rare'},royal:{name:'Ren — Garde solaire',price:1800,cls:'skin-royal',owner:'ren',rarity:'Rare'},void:{name:'Kuro — Héraut du Néant',price:2600,cls:'skin-void',owner:'kuro',rarity:'Épique'},emerald:{name:'Elara — Gardienne émeraude',price:3800,cls:'skin-emerald',owner:'elara',rarity:'Épique'},obsidian:{name:'Vex — Corsaire de l’ombre',price:5200,cls:'skin-obsidian',owner:'vex',rarity:'Épique'},solar:{name:'Orion — Empereur solaire',price:6800,cls:'skin-solar',owner:'orion',rarity:'Légendaire'},celestial:{name:'Sora — Valkyrie céleste',price:8500,cls:'skin-celestial',owner:'sora',rarity:'Légendaire'},bloodmoon:{name:'Nyx — Reine de l’éclipse',price:10500,cls:'skin-bloodmoon',owner:'nyx',rarity:'Légendaire'},dragon:{name:'Ryo — Seigneur draconique',price:13000,cls:'skin-dragon',owner:'ryo',rarity:'Légendaire'},
@@ -936,17 +1083,23 @@ const skinPack={
   gromCollection3:{name:'Grom — Impérial 3',price:7500,cls:'skin-frost',owner:'grom',rarity:'Légendaire'},
   gromCollection4:{name:'Grom — Astral 4',price:12000,cls:'skin-violet',owner:'grom',rarity:'Mythique'},
 };
+save=loadSave();
+saveLocalProgress(true);
 function skinArt(cls='skin-default',battle=false){return `<div class="${battle?'battleSkin':'skinPreview'} ${cls}"><span class="aura"></span><span class="cape"></span><span class="shoulder"></span><span class="sash"></span><span class="body"></span><span class="armor"></span><span class="head"></span><span class="horn"></span><span class="visor"></span><span class="rune"></span><span class="mark"></span><span class="blade"></span><span class="gem"></span><span class="trim"></span><span class="weapon"></span><span class="weapon2"></span></div>`}
 function enemySkinFor(name,boss){const n=name.toLowerCase();if(n.includes('loup'))return 'enemy-wolf';if(n.includes('lave')||n.includes('flamme')||n.includes('infernal'))return 'enemy-magma';if(n.includes('glace')||n.includes('givre')||n.includes('polaire')||n.includes('gelé'))return 'enemy-frost';if(n.includes('néant')||n.includes('abyss')||n.includes('abyssal'))return 'enemy-void';if(n.includes('mage')||n.includes('prêtre')||n.includes('oracle'))return 'enemy-crystal';if(n.includes('royal')||n.includes('roi')||n.includes('duc')||n.includes('seigneur'))return 'enemy-royal';if(n.includes('spectre')||n.includes('fantôme'))return 'enemy-spectral';if(n.includes('golem')||n.includes('colosse')||n.includes('titan'))return 'enemy-beast';if(n.includes('corrompu')||n.includes('plague')||n.includes('toxique'))return 'enemy-plague';return boss?'enemy-boss':'enemy-shadow'}
 function enemySkinArt(cls,icon){return `<div class="enemySkinArt ${cls}"><span class="eAura"></span><span class="eHead">${icon}</span><span class="eBody"></span><span class="eEyes"></span><span class="eCore"></span><span class="eWeapon"></span></div>`}
 function openShop(){
   const s=stats(),lvl=charLevel(),powers=save.characterPowers[save.selected]||{};const skins=Object.entries(skinPack).filter(([,x])=>!x.base);const next=lvl<MAX_CHARACTER_LEVEL?upgradeCost(lvl+1):0;
   const specialHtml=Object.entries(specialPowerData).map(([level,x])=>{const n=Number(level),unlocked=lvl>=n,owned=!!powers[n];let action=owned?'<button class="green" disabled>ACHETÉ</button>':!unlocked?`<button disabled>🔒 NIVEAU ${n}</button>`:`<button class="gold" onclick="buySpecialPower(${n})">💰 ${x.cost}<br>ACHETER</button>`;return `<div class="shopItem specialPower"><div class="spInfo"><b>${x.icon} ${x.name}</b><br><span class="tiny">Niveau ${n} • ${x.desc} • ${chars[save.selected].name}</span></div><div>${action}</div></div>`}).join('');
-  const skinHtml=skins.map(([id,x])=>{const owned=!!save.skins[id],equipped=owned&&equippedSkinFor(x.owner)===id,ownerName=chars[x.owner]?.name||x.owner;const button=equipped?'<button class="gold" disabled>ÉQUIPÉ</button>':owned?`<button class="purple" onclick="equipSkin('${id}')">ÉQUIPER</button>`:`<button class="purple" onclick="buySkin('${id}',${x.price})">💰 ${x.price.toLocaleString('fr-FR')} • ACHETER</button>`;return `<div class="card skin ${owned?'':'locked'}">${skinArt(x.cls)}<div class="skinInfo"><b>${x.name}</b><br><span class="skinOwner">👤 ${ownerName}</span> • <span class="skinLegend">${x.rarity}</span><br>${owned?'<span class="onlineBadge">Possédé</span>':`<span class="price">💰 ${x.price.toLocaleString('fr-FR')}</span>`}</div>${button}</div>`}).join('');
+  const skinCard=([id,x])=>{const owned=!!save.skins[id],equipped=owned&&equippedSkinFor(x.owner)===id,ownerName=chars[x.owner]?.name||x.owner;const button=equipped?'<button class="gold" disabled>ÉQUIPÉ</button>':owned?`<button class="purple" onclick="equipSkin('${id}')">ÉQUIPER</button>`:x.chestOnly?'<button disabled>🎁 Coffres uniquement</button>':x.eventOnly?'<button disabled>🎄 Avent uniquement</button>':`<button class="purple" onclick="buySkin('${id}',${x.price})">💰 ${x.price.toLocaleString('fr-FR')} • ACHETER</button>`;return `<div class="card skin ${owned?'':'locked'}">${skinArt(x.cls)}<div class="skinInfo"><b>${x.name}</b><br><span class="skinOwner">👤 ${ownerName}</span> • <span class="skinLegend">${x.rarity}</span><br>${owned?'<span class="onlineBadge">Possédé</span>':x.chestOnly?'<span class="price">Butin exclusif</span>':x.eventOnly?'<span class="price">Récompense du 25 décembre</span>':`<span class="price">💰 ${x.price.toLocaleString('fr-FR')}</span>`}</div>${button}</div>`};
+  const skinHtml=skins.filter(([,x])=>!x.christmas&&!x.eventOnly&&!x.eliteCollection&&!x.chestOnly).map(skinCard).join('');
+  const christmasHtml=skins.filter(([,x])=>x.christmas||x.eventOnly).map(skinCard).join('');
+  const chestHtml=skins.filter(([,x])=>x.chestOnly).map(skinCard).join('');
+  const eliteHtml=skins.filter(([,x])=>x.eliteCollection).map(skinCard).join('');
   const html=`<div class="shopCoins">💰 <b>${save.gold.toLocaleString('fr-FR')}</b> pièces disponibles</div>
     <div class="notice">🎮 Personnage actif : <b>${chars[save.selected].name}</b> • ⚡ Niveau <b>${lvl}/${MAX_CHARACTER_LEVEL}</b><br>❤️ ${s.maxHP} PV • ⚔️ ${s.atk} dégâts<br><span class="muted">Les améliorations se font maintenant dans l’écran Personnages et ne renforcent que le personnage choisi.</span></div>
     <div class="shopItem shopPotion"><div><b>🧪 Potion de soin</b><br><span class="muted">Restaure 30% des PV pendant un combat.</span><br>Stock actuel : <b>${save.potions}</b></div><div class="row"><button class="green" onclick="buyPotion(1)">💰 150 • +1</button><button class="green" onclick="buyPotion(5)">💰 700 • +5</button></div></div>
-    <h3>🎨 Skins premium</h3><div class="notice tiny">Les skins proposent maintenant plusieurs palettes et des armes/accessoires visuels. ⭐ Chaque personnage possède un skin ULTIME Arc-en-ciel à 50 000 pièces. Les pouvoirs et talents se débloquent dans l’écran Personnages. L’attaque ultime de niveau 20 doit être achetée séparément.</div><div class="skinGrid">${skinHtml}</div>`;
+    <div class="christmasShop"><h3>🎄 Collection de Noël — 21 skins</h3><div class="tiny">20 skins premium de Noël et 1 exclusivité du calendrier. Apparences cosmétiques, sans bonus de combat.</div><div class="skinGrid">${christmasHtml}</div></div><h3>🎁 Exclusivités des coffres</h3><div class="notice tiny">2 % : skin exclusif • 10 % : trésor rare • 35 % : or • 12 % : score • 40,99 % : potions • 0,01 % : jackpot admin.</div><div class="skinGrid">${chestHtml}</div><h3>✨ Collection Élite — 8 nouveaux skins</h3><div class="skinGrid">${eliteHtml}</div><h3>🎨 Skins premium</h3><div class="notice tiny">Les skins proposent maintenant plusieurs palettes et des armes/accessoires visuels. ⭐ Chaque personnage possède un skin ULTIME Arc-en-ciel à 50 000 pièces. Les pouvoirs et talents se débloquent dans l’écran Personnages. L’attaque ultime de niveau 20 doit être achetée séparément.</div><div class="skinGrid">${skinHtml}</div>`;
   openModal('🛒 Boutique',html);
 }
 function buyPotion(amount){const cost=amount===5?700:150;if(save.gold<cost){showToast('Pas assez de pièces.');return}save.gold-=cost;save.potions+=amount;persist();openShop();showToast(`🧪 +${amount} potion${amount>1?'s':''}.`)}
@@ -961,12 +1114,12 @@ function equipSkin(id){
   persist();renderCharacters();openShop();showToast(`🎨 ${x.name} équipé !`);
 }
 
-function buySkin(id,cost){const x=skinPack[id];if(!x)return;if(x.base){save.skins[id]=true;save.characterSkins=save.characterSkins||{};save.characterSkins[x.owner]=id;if(x.owner===save.selected)save.skin=id;persist();openShop();return}if(save.gold<cost){showToast('Pas assez de pièces.');return}save.gold-=cost;save.skins[id]=true;addActivity(`🎨 Skin acheté : ${x.name}.`,'achievement');checkAchievements();save.characterSkins=save.characterSkins||{};save.characterSkins[x.owner]=id;if(x.owner===save.selected)save.skin=id;persist();openShop();showToast(`${x.name} acheté !`)}
+function buySkin(id,cost){const x=skinPack[id];if(!x)return;if(x.chestOnly){showToast('Ce skin se gagne uniquement dans les coffres.');return;}if(x.eventOnly){showToast('Ce skin se gagne dans le calendrier de Noël.');return;}if(!x.base&&save.skins[id]){showToast('Skin déjà possédé.');return;}cost=x.price;if(x.base){save.skins[id]=true;save.characterSkins=save.characterSkins||{};save.characterSkins[x.owner]=id;if(x.owner===save.selected)save.skin=id;persist();openShop();return}if(save.gold<cost){showToast('Pas assez de pièces.');return}save.gold-=cost;save.skins[id]=true;addActivity(`🎨 Skin acheté : ${x.name}.`,'achievement');checkAchievements();save.characterSkins=save.characterSkins||{};save.characterSkins[x.owner]=id;if(x.owner===save.selected)save.skin=id;persist();openShop();showToast(`${x.name} acheté !`)}
 function openScores(){const rows=[['1','ShadowMaster','98 420'],['2','Kaien_77','82 100'],['3','AikoMoon','75 630'],['4','RenGuard','69 440'],['5','MiaFire','61 200']];openModal('🏆 Classement',`<div class="notice"><span class="offlineBadge">MODE LOCAL</span> Ce classement est préparé pour être relié à un serveur. GitHub Pages seul ne peut pas stocker un classement mondial partagé entre tous les joueurs.</div><table class="miniTable"><tr><th>#</th><th>Joueur</th><th>Score</th></tr>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</table><p class="muted">Ton meilleur score local : <b>${save.bestScore}</b></p>`)}
 function openSocial(){openModal('👥 Amis & duel',`<div class="notice">👤 Amis</div><div class="grid">${save.friends.map(f=>`<div class="card"><b>🟢 ${f}</b><br><span class="muted">Ami</span><br><button onclick="showToast('Invitation envoyée à ${f}')">Inviter en duel</button></div>`).join('')}</div><div class="notice">⚔️ <b>Duels joueurs</b><br><span class="muted">L'interface est prête, mais un vrai duel entre deux iPhone nécessite un serveur temps réel. Cette version GitHub Pages garde le jeu solo fonctionnel sans faux multijoueur.</span></div><button onclick="showToast('Mode duel en attente du serveur')">Créer une partie</button>`)}
-function openSettings(){openModal('⚙ Réglages',`<div class="shopItem"><div>🎵 Musique</div><button onclick="toggleSetting('music')">${save.settings.music?'ON':'OFF'}</button></div><div class="shopItem"><div>🔊 Sons</div><button onclick="toggleSetting('sfx')">${save.settings.sfx?'ON':'OFF'}</button></div><div class="shopItem"><div>📳 Vibration</div><button onclick="toggleSetting('vibration')">${save.settings.vibration?'ON':'OFF'}</button></div><div class="shopItem"><div>💾 Sauvegarde</div><button class="red" onclick="resetSave()">RÉINITIALISER</button></div>`)}
+function openSettings(){openModal('⚙ Réglages',`<div class="shopItem"><div>🎵 Musique</div><button onclick="toggleSetting('music')">${save.settings.music?'ON':'OFF'}</button></div><div class="shopItem"><div>🔊 Sons</div><button onclick="toggleSetting('sfx')">${save.settings.sfx?'ON':'OFF'}</button></div><div class="shopItem"><div>📳 Vibration</div><button onclick="toggleSetting('vibration')">${save.settings.vibration?'ON':'OFF'}</button></div><div class="shopItem"><div>💾 Sauvegarde automatique<br><span class="tiny" id="autoSaveSettingsStatus">Activée</span><br><span class="tiny">Toutes les 5 secondes et après chaque action importante.</span></div><button class="green" onclick="manualLocalSave()">SAUVEGARDER</button></div><div class="shopItem"><div>Effacer la progression</div><button class="red" onclick="resetSave()">RÉINITIALISER</button></div>`);refreshSaveStatus()}
 function toggleSetting(k){save.settings[k]=!save.settings[k];persist();openSettings();if(k==='music')toggleMusic();else if(k==='sfx')resumeAudio()}
-function resetSave(){if(!confirm('Réinitialiser toute la progression ?'))return;save=defaultSave();persist();closeModal();showToast('Progression réinitialisée')}
+function resetSave(){if(!confirm('Réinitialiser toute la progression ?'))return;save=defaultSave();persist();try{localStorage.removeItem(LOCAL_BACKUP_KEY);localStorage.removeItem('shadowLegacyV8');localStorage.removeItem('shadowLegacyV7');}catch(e){}closeModal();showToast('Progression réinitialisée')}
 
 /* Optional cloud save. Configure these two constants with a Supabase project. */
 const SUPABASE_URL=''; // à remplir avec l’URL de ton projet Supabase
@@ -1041,19 +1194,78 @@ function checkAchievements(){
 const ADMIN_PIN_HASH='3846482e76ecb69f0d76fd74ae5746ff74808ad76b266df341d924e54b6d9dc1';
 let journalTitleTaps=0, journalTitleTapTimer=null;
 
+const ADVENT_PIN_HASH='af25b52a4a6686e4e84bb7558d327206054f65b867fe6bc1488862bce52fea2c';
+const ADVENT_PUZZLES=[{"q":"Je tombe du ciel sans me faire mal. Au chaud, je disparais. Qui suis-je ?","a":["neige","la neige","flocon","un flocon","flocon de neige"],"h":"Je suis blanche.","gold":700,"potions":1,"code":"GIVRE-01-B629"},{"q":"Je grandis quand on me retire de la matière. Qui suis-je ?","a":["trou","un trou","le trou"],"h":"On peut me creuser.","gold":800,"potions":0,"code":"GIVRE-02-FD20"},{"q":"Quelle lettre apparaît une fois dans « Noël », trois fois dans « enneigé » et jamais dans « sapin » ? (Accents ignorés.)","a":["e"],"h":"Cherche une voyelle.","gold":900,"potions":1,"code":"GIVRE-03-6DAE"},{"q":"Trois lutins fabriquent trois jouets en trois minutes. Combien de minutes faut-il à neuf lutins pour neuf jouets ?","a":["3","trois"],"h":"Ils travaillent en parallèle.","gold":1000,"potions":1,"code":"GIVRE-04-F163","fragment":"6","position":1},{"q":"Je peux être cassé sans être touché. On me fait en donnant sa parole. Qui suis-je ?","a":["promesse","une promesse","la promesse"],"h":"On peut me tenir.","gold":1000,"potions":0,"code":"GIVRE-05-295F"},{"q":"Quel nombre suit 2, 4, 8, 16 ?","a":["32","trente deux"],"h":"Multiplie par deux.","gold":1200,"potions":1,"code":"GIVRE-06-D2B1"},{"q":"Je suis plein de trous, pourtant je retiens de l’eau. Qui suis-je ?","a":["eponge","une eponge","l eponge"],"h":"On me trouve près de l’évier.","gold":800,"potions":2,"code":"GIVRE-07-C620"},{"q":"Un sapin porte 18 boules. Un tiers est rouge. Combien sont rouges ?","a":["6","six"],"h":"Divise par trois.","gold":1200,"potions":1,"code":"GIVRE-08-0B1B","fragment":"8","position":2},{"q":"Plus je sèche, plus je deviens mouillée. Qui suis-je ?","a":["serviette","une serviette","la serviette"],"h":"Après la douche.","gold":1100,"potions":0,"code":"GIVRE-09-8C20"},{"q":"Je possède des aiguilles mais je ne pique pas. Je donne l’heure. Qui suis-je ?","a":["horloge","une horloge","montre","une montre","pendule","une pendule"],"h":"Tic-tac.","gold":1000,"potions":2,"code":"GIVRE-10-34AF"},{"q":"Quel nombre manque : 1, 1, 2, 3, 5, 8, … ?","a":["13","treize"],"h":"Additionne les deux précédents.","gold":1300,"potions":0,"code":"GIVRE-11-4AB3"},{"q":"Un lutin a 15 cadeaux. Il en donne 4 puis reçoit 7. Combien en a-t-il ?","a":["18","dix huit"],"h":"15 − 4 + 7.","gold":1400,"potions":1,"code":"GIVRE-12-558F","fragment":"9","position":3},{"q":"Je te suis sous le soleil, mais disparais dans l’obscurité totale. Qui suis-je ?","a":["ombre","une ombre","mon ombre","l ombre"],"h":"Le nom du jeu donne un indice.","gold":1200,"potions":1,"code":"GIVRE-13-6D21"},{"q":"Je parle sans bouche et je réponds sans réfléchir. Qui suis-je ?","a":["echo","un echo","l echo"],"h":"Crie dans une montagne.","gold":1300,"potions":1,"code":"GIVRE-14-B4AE"},{"q":"Un train électrique va vers le nord. Le vent souffle vers le sud. Où va sa fumée ?","a":["nulle part","pas de fumee","aucune","aucune fumee","il n y a pas de fumee","il ne fume pas"],"h":"Observe le type de train.","gold":1500,"potions":0,"code":"GIVRE-15-CF4B"},{"q":"Je suis le seul chiffre non nul qui reste identique lorsqu’on le multiplie par lui-même. Qui suis-je ?","a":["1","un"],"h":"Teste les petits chiffres.","gold":1400,"potions":1,"code":"GIVRE-16-29F3","fragment":"9","position":4},{"q":"Deux pères et deux fils mangent chacun un biscuit. Trois biscuits suffisent. Combien de personnes sont présentes ?","a":["3","trois"],"h":"Pense aux générations.","gold":1500,"potions":1,"code":"GIVRE-17-9814"},{"q":"Quel nombre vient ensuite : 1, 4, 9, 16, 25 ?","a":["36","trente six"],"h":"Les carrés parfaits.","gold":1600,"potions":0,"code":"GIVRE-18-2DCF"},{"q":"Je suis un mot de cinq lettres. Si on enlève ma première lettre, je deviens « ange ». Je suis l’ordre de remettre les choses à leur place. Qui suis-je ?","a":["range"],"h":"Un verbe à l’impératif.","gold":1300,"potions":2,"code":"GIVRE-19-21FA"},{"q":"Un coffre a quatre serrures. Chaque serrure utilise une clé différente. Combien de clés faut-il au minimum ?","a":["4","quatre"],"h":"Une par serrure.","gold":1700,"potions":1,"code":"GIVRE-20-8510","fragment":"4","position":5},{"q":"Si cinq machines font cinq objets en cinq minutes, combien de minutes faut-il à 100 machines pour 100 objets ?","a":["5","cinq"],"h":"Chaque machine travaille au même rythme.","gold":1600,"potions":1,"code":"GIVRE-21-C27A"},{"q":"Je suis le début de « fin », la fin de « chef » et absent de « Noël ». Qui suis-je ?","a":["f"],"h":"Une lettre.","gold":1800,"potions":0,"code":"GIVRE-22-8D0A"},{"q":"Dans une pièce, quatre coins. Dans chaque coin, un chat. Chaque chat voit trois chats. Combien y a-t-il de chats ?","a":["4","quatre"],"h":"Les chats se regardent.","gold":1800,"potions":2,"code":"GIVRE-23-0C7F"},{"q":"Quel est le résultat de 24 ÷ 3 + 2 × 5 ?","a":["18","dix huit"],"h":"Les multiplications et divisions avant les additions.","gold":2500,"potions":2,"code":"GIVRE-24-4CD6","fragment":"3","position":6},{"q":"Je suis formé des premières lettres de Neige, Ombre, Étoile et Lutin. Quel mot de fête suis-je ?","a":["noel"],"h":"Lis les initiales.","gold":3000,"potions":3,"code":"GIVRE-25-FCE6","skin":"kaienNoel"}];
+const WINTER_ADMIN_HASH='83597a88e74a5ed005c8553d0fdbfe7636b5fa6840575ab9b2d56cb2b252f102';
+
+const WINTER_FRAGMENT_DAYS=[4,8,12,16,20,24];
+const WINTER_COMMANDS={or:{label:'+5 000 pièces',gold:5000},potions:{label:'+8 potions',potions:8},skin:{label:'Skin Kaien — Givre noir',skin:'kaienFrost'}};
+function adventInfo(now=new Date()){
+ const year=now.getFullYear(),december=now.getMonth()===11;
+ const clean=x=>Array.isArray(x)?[...new Set(x.filter(n=>Number.isInteger(n)&&n>=1&&n<=25))]:[];
+ return {year,december,available:december?Math.min(now.getDate(),25):0,claimed:clean(save.adventClaims?.[year]),solved:clean(save.adventSolved?.[year])};
+}
+function adventSet(key,year,value){if(!save[key]||typeof save[key]!=='object'||Array.isArray(save[key]))save[key]={};save[key][year]=value;}
+function adventRewardText(r){return [r.gold?`+${r.gold.toLocaleString('fr-FR')} pièces`:'',r.potions?`+${r.potions} potion${r.potions>1?'s':''}`:'',r.skin?skinPack[r.skin].name:''].filter(Boolean).join(' • ');}
+function adventNormalize(v){return String(v).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();}
+function adventAvailable(day,info){return Number.isInteger(day)&&day>=1&&day<=info.available;}
+function winterAdminReady(info=adventInfo()){return info.available===25&&info.solved.length===25&&info.claimed.length===25;}
+function openAdventCalendar(){
+ const info=adventInfo();
+ const doors=ADVENT_PUZZLES.map((r,i)=>{const d=i+1,solved=info.solved.includes(d),claimed=info.claimed.includes(d),ready=adventAvailable(d,info);return `<button class="adventDoor ${solved&&claimed?'done':solved?'solved':ready?'ready':'locked'} ${d===25?'final':''}" ${ready?'':'disabled'} onclick="openAdventPuzzle(${d})"><span>${!ready?'🔒':solved&&claimed?'✅':solved?'🔑':d===25?'🎅':'🧩'}</span><strong>${d}</strong><small>${!ready?'À venir':solved&&claimed?'Terminé':solved?'Code obtenu':'Énigme'}</small></button>`;}).join('');
+ const fragments=WINTER_FRAGMENT_DAYS.map(d=>`<b>${info.solved.includes(d)?ADVENT_PUZZLES[d-1].fragment:'?'}</b>`).join('');
+ openModal('🎄 Les secrets de Noël',`<div class="adventBanner"><div style="font-size:32px">❄️ 🎄 ❄️</div><h3>LA CHASSE AUX SECRETS</h3><p>${info.year} • ${info.december?'Une énigme par jour jusqu’au 25 décembre. Rattrapage possible jusqu’au 31.':'Rendez-vous le 1er décembre !'}</p><div class="adventProgress"><span style="width:${info.solved.length/25*100}%"></span></div><p>${info.solved.length}/25 énigmes • ${info.claimed.length}/25 cadeaux</p></div><div class="adventGrid">${doors}</div><div class="adventPuzzle"><b>🔑 Le PIN du gardien</b><div class="adventFragments">${fragments}</div><span class="tiny">Six fragments dans les portes 4, 8, 12, 16, 20 et 24. Assemble-les dans l’ordre. Résous et valide les 25 portes pour activer le menu administrateur de Noël.</span>${winterAdminReady(info)?'<p>Le menu du gardien est prêt ! Saisis le PIN dans l’accès secret du journal.</p>':''}</div><div class="adventPuzzle"><b>🎁 Entrer un code de récompense</b><input class="adventInput" id="adventRewardCode" placeholder="GIVRE-…" autocomplete="off" onkeydown="if(event.key===\'Enter\')redeemAdventCode()"><button class="gold" style="width:100%" onclick="redeemAdventCode()">RÉCUPÉRER</button></div><p class="adventFoot">25 décembre : skin exclusif de Kaien ! Découvre aussi les 20 skins premium de Noël dans la boutique.</p><button style="width:100%" onclick="openJournal()">↩ Retour au journal</button>`);
+}
+function openAdventPuzzle(day){
+ const info=adventInfo();if(!adventAvailable(day,info)){showToast('🔒 Pas encore disponible.');return;}
+ const r=ADVENT_PUZZLES[day-1],solved=info.solved.includes(day),claimed=info.claimed.includes(day);
+ openModal(`🎄 Porte ${day} — décembre`,`<div class="adventPuzzle"><b>🧩 Énigme du jour</b><p>${r.q}</p>${solved?`<p>✅ Énigme résolue !</p><p>Ton code cadeau :</p><b class="adventCode">${r.code}</b>${r.fragment?`<p>🔑 Fragment ${r.position}/6 : <b>${r.fragment}</b></p>`:''}<p>${claimed?'Cadeau déjà récupéré.':'Entre ce code dans le calendrier pour recevoir le cadeau.'}</p><button class="gold" onclick="openAdventCalendar()">ALLER AUX CODES</button>`:`<input class="adventInput" id="adventAnswer" placeholder="Ta réponse…" autocomplete="off" onkeydown="if(event.key==='Enter')solveAdventPuzzle(${day})"><button class="gold" onclick="solveAdventPuzzle(${day})">VALIDER</button><details style="margin-top:12px"><summary>Besoin d’un indice ?</summary><p>${r.h}</p></details>`}</div><div class="notice">🎁 Récompense : ${adventRewardText(r)}${day===25?skinArt('skin-noel'):''}</div><button style="width:100%" onclick="openAdventCalendar()">↩ Calendrier</button>`);
+}
+function solveAdventPuzzle(day,answer=$('adventAnswer')?.value){
+ const info=adventInfo();if(!adventAvailable(day,info))return false;
+ const r=ADVENT_PUZZLES[day-1];if(!r.a.map(adventNormalize).includes(adventNormalize(answer??''))){showToast('❄️ Essaie encore !');return false;}
+ if(!info.solved.includes(day)){adventSet('adventSolved',info.year,[...info.solved,day]);persist();}
+ openAdventPuzzle(day);showToast('🔑 Énigme résolue !');return true;
+}
+function redeemAdventCode(code=$('adventRewardCode')?.value){
+ const info=adventInfo(),day=ADVENT_PUZZLES.findIndex(r=>r.code===String(code??'').trim().toUpperCase())+1;
+ if(!adventAvailable(day,info)||!info.solved.includes(day)){showToast('Code invalide ou énigme non résolue.');return false;}
+ if(info.claimed.includes(day)){showToast('Cadeau déjà récupéré !');return false;}
+ const r=ADVENT_PUZZLES[day-1];adventSet('adventClaims',info.year,[...info.claimed,day]);save.gold+=r.gold;save.potions+=r.potions;if(r.skin)save.skins[r.skin]=true;
+ addActivity(`🎄 Avent ${info.year} — porte ${day} : ${adventRewardText(r)}.`,'achievement');persist();checkAchievements();openAdventCalendar();showToast('🎁 '+adventRewardText(r));return true;
+}
+function openWinterAdmin(){
+ const info=adventInfo();if(!winterAdminReady(info)){showToast('Termine les 25 portes pour accéder au gardien.');return;}
+ const used=save.adventAdminClaims?.[info.year]||[];
+ openModal('🔐 Administration de Noël',`<div class="adventBanner"><h3>GARDIEN DE NOËL</h3><p>Tu as résolu les 25 énigmes ! Voici trois privilèges, chacun utilisable une seule fois par année.</p></div>${Object.entries(WINTER_COMMANDS).map(([k,r])=>`<div class="shopItem"><div><b>/${k}</b><br>${r.label}</div><button ${used.includes(k)?'disabled':''} onclick="runWinterCommand('${k}')">${used.includes(k)?'UTILISÉ':'ACTIVER'}</button></div>`).join('')}<input class="adventInput" id="winterCommand" placeholder="Commande de Noël…" onkeydown="if(event.key==='Enter')runWinterCommand()"><button class="gold" onclick="runWinterCommand()">EXÉCUTER</button><p class="tiny">Pas de fin automatique, de niveau maximum ou de déblocage global.</p><button onclick="openJournal()">↩ Journal</button>`);
+}
+function runWinterCommand(key=$('winterCommand')?.value){
+ const info=adventInfo();if(!winterAdminReady(info))return false;
+ key=String(key??'').trim().toLowerCase().replace(/^\//,'');if(!Object.hasOwn(WINTER_COMMANDS,key)){showToast('Commande de Noël inconnue.');return false;}
+ const used=Array.isArray(save.adventAdminClaims?.[info.year])?save.adventAdminClaims[info.year]:[];if(used.includes(key)){showToast('Commande déjà utilisée !');return false;}
+ const r=WINTER_COMMANDS[key];adventSet('adventAdminClaims',info.year,[...used,key]);save.gold+=r.gold||0;save.potions+=r.potions||0;if(r.skin)save.skins[r.skin]=true;addActivity('🎄 Privilège du gardien : '+r.label,'achievement');persist();checkAchievements();openWinterAdmin();showToast(r.label);return true;
+}
+
 async function hashAdminPin(pin){
   const data=new TextEncoder().encode(pin);
   const buf=await crypto.subtle.digest('SHA-256',data);
   return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
 }
 async function openAdminPanel(){
-  const entered=prompt('Accès administrateur — entre ton code PIN :');
+  const entered=prompt('Accès secret — entre ton code PIN :');
   if(entered===null)return;
-  const ok=(await hashAdminPin(entered))===ADMIN_PIN_HASH;
-  if(!ok){showToast('⛔ Accès refusé.');return;}
+  if(save.chestAdminCode&&entered.trim().toUpperCase()===save.chestAdminCode){openFullAdmin();return;}
+  let hash;
+  try{hash=await hashAdminPin(entered.trim())}catch(e){showToast('🔒 Ouvre le jeu via HTTPS ou localhost.');return;}
+  if(hash===ADVENT_PIN_HASH){openAdventCalendar();return;}
+  if(hash===WINTER_ADMIN_HASH){openWinterAdmin();return;}
+  if(hash!==ADMIN_PIN_HASH){showToast('⛔ Accès refusé.');return;}
+  openFullAdmin();
+}
+function openFullAdmin(){
   openModal('🔐 Administration',`<div class="notice"><b>Mode administrateur</b><br><span class="muted">Ces outils sont cachés aux joueurs.</span></div>
   <div class="commandBox"><input id="journalCommand" placeholder="Commande administrateur…" onkeydown="if(event.key==='Enter')runJournalCommand()"><button class="gold" onclick="runJournalCommand()">EXÉCUTER</button></div>
-  <div class="chatHint">Outils admin : ajouter des pièces, débloquer un chapitre ou terminer immédiatement l'aventure.</div>
+  <div class="chatHint">Commandes : /tout, /unlock, /fin, /skins, /mondes, /or, /potions 100, /gold 100000, /rainbows, /equipements.</div>
   <div class="adminActions"><button onclick="adminFinishGame()">👑 Finir le jeu</button><button onclick="adminAddGold()">💰 +100 000 pièces</button></div>`);
 }
 function adminFinishGame(){
@@ -1080,6 +1292,7 @@ function adminFinishGame(){
   save.skins=save.skins||{};
   save.characterSkins=save.characterSkins||{};
   Object.entries(skinPack).forEach(([id,x])=>{
+    
     save.skins[id]=true;
     if(x.owner)save.characterSkins[x.owner]=id;
   });
@@ -1145,6 +1358,7 @@ function adminUnlockEverything(){
   save.skins=save.skins||{};
   save.characterSkins=save.characterSkins||{};
   Object.entries(skinPack).forEach(([id,x])=>{
+    
     save.skins[id]=true;
     if(x.owner)save.characterSkins[x.owner]=id;
   });
@@ -1166,6 +1380,7 @@ function adminUnlockAllSkins(){
   save.skins=save.skins||{};
   save.characterSkins=save.characterSkins||{};
   Object.entries(skinPack).forEach(([id,x])=>{
+    
     save.skins[id]=true;
     if(x.owner) save.characterSkins[x.owner]=id;
   });
@@ -1236,7 +1451,7 @@ function openJournal(){
   const achievements=[...Array.from({length:20},(_,i)=>['world'+(i+1),`🌍 Monde ${i+1}`,`Terminer les 5 chapitres du monde ${i+1}.`]),['chapters10','⚔️ Dix victoires','Terminer 10 chapitres.'],['chapters25','🏆 Vétéran','Terminer 25 chapitres.'],['chapters50','👑 Légende','Terminer 50 chapitres.'],['chapters100','🌟 Apogée','Terminer les 125 chapitres.'],['level12','⚡ Niveau 12','Monter un personnage au niveau 12.'],['level17','🔥 Niveau 17','Monter un personnage au niveau 17.'],['equipment17','🛡️ Équipement ultime','Atteindre le niveau 17 et obtenir l’équipement.'],['firstSkin','🎨 Nouvelle apparence','Acheter un premier skin premium.'],['tenSkins','🧳 Collectionneur','Acheter 10 skins premium.'],['gold10000','💰 Trésorier','Posséder 10 000 pièces ou plus.']];
   const achHtml=achievements.map(a=>{const done=!!save.achievements?.[a[0]];return `<div class="achievement ${done?'done':'locked'}"><b>${done?'✅':'🔒'} ${a[1]}</b><span class="tiny">${a[2]}</span></div>`}).join('');
   const logs=(save.activityLog||[]).map(x=>`<div class="activityItem"><div>${x.type==='achievement'?'🏆':'📜'} ${x.text}</div><div class="time">${new Date(x.time).toLocaleString('fr-FR')}</div></div>`).join('');
-  openModal('💬 Journal & succès',`<div class="notice"><b>Journal personnel</b><br><span class="muted">Ce chat est uniquement ton journal : aucun message avec d'autres joueurs.</span></div><h3>🏆 Succès</h3><div class="achievementGrid">${achHtml}</div><h3>📜 Historique</h3><div class="activityList">${logs||'<div class="muted">Aucun événement.</div>'}</div>`);
+  openModal('💬 Journal & succès',`<div class="notice"><b>Journal personnel</b><br><span class="muted">Ce chat est uniquement ton journal : aucun message avec d'autres joueurs.</span></div>${save.chestAdminCode?`<div class="notice"><b>👑 Ton code jackpot admin</b><br>${save.chestAdminCode}</div>`:''}<h3>🏆 Succès</h3><div class="achievementGrid">${achHtml}</div><h3>📜 Historique</h3><div class="activityList">${logs||'<div class="muted">Aucun événement.</div>'}</div>`);
   const title=$('modalTitle');
   if(title){
     title.onclick=()=>{
@@ -1255,7 +1470,8 @@ function runJournalCommand(){
   if(/^\/or$/i.test(raw)){adminAddGold();return;}
   if(/^\/daily$/i.test(raw)){adminClaimDaily();return;}
   if(/^\/dailyreset$/i.test(raw)){adminResetDaily();return;}
-  if(/^\/unlock$/i.test(raw)){adminUnlockEverything();return;}
+  if(/^\/(?:unlock|tout|all)$/i.test(raw)){save.potions=Math.max(save.potions,999);adminUnlockEverything();return;}
+  if(/^\/potions(?:\s+\d+)?$/i.test(raw)){const n=Number(raw.split(/\s+/)[1]||100);if(!Number.isSafeInteger(n)||n<1||n>100000){showToast('Quantité invalide');return;}save.potions+=n;persist();showToast('🧪 +'+n+' potions');return;}
 
   // Commandes admin supplémentaires — aucune n'est affichée dans l'interface joueur.
   if(/^\/mondes$/i.test(raw)){adminUnlockWorlds();return;}
@@ -1294,7 +1510,7 @@ function runJournalCommand(){
   if(/^\/rainbows$/i.test(raw)){adminUnlockRainbowSkins(false);return;}
   showToast('Commande inconnue.');
 }
-function openModal(title,body){$('modalTitle').textContent=title;$('modalBody').innerHTML=body;$('modal').classList.add('open')}
+function openModal(title,body){$('modalTitle').onclick=null;$('modalTitle').textContent=title;$('modalBody').innerHTML=body;$('modal').classList.add('open')}
 function closeModal(){$('modal').classList.remove('open')}
 function showToast(t){const el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove('show'),1800)}
 let audio=null,master=null,musicGain=null,musicTimer=null,musicStep=0;
@@ -1350,7 +1566,7 @@ const originalAdvance=advanceCutscene;
 advanceCutscene=function(){ $('cutscene').classList.remove('show');clearInterval(state.cinTimer);if(state.mode==='bossVictory'){if(state.chapter===chapters.length-1){finalVictory();return}openWorldMap();return}if(state.mode==='cutscene'){beginBattle();return}}
 function finalVictory(){clearInterval(state.enemyTimer);state.finished=true;if(!save.completedChapters.includes(state.chapter))save.completedChapters.push(state.chapter);save.bestScore=Math.max(save.bestScore,state.score+1000);persist();show('result');$('resultIcon').textContent='👑';$('resultTitle').textContent='VICTOIRE FINALE';$('resultTitle').className='resultTitle victory';$('resultText').textContent='L’Apogée du Néant est vaincue. Une dernière cinématique marque la fin de cette aventure.';$('resultScore').textContent=`Score final : ${state.score+1000} • aventure terminée`;setTimeout(()=>showFinalCutscene(),450)}
 function showFinalCutscene(){show('gameplay');showCutscene('FIN — SHADOW LEGACY','Le royaume retrouve son équilibre. Les héros regardent l’horizon tandis que le dernier fragment de l’ombre disparaît. L’aventure est terminée… pour l’instant.','🌅');state.mode='final';const old=$('cutscene').querySelector('button');old.onclick=()=>{ $('cutscene').classList.remove('show');show('menu'); }}
-window.addEventListener('load',()=>{spawnParticles();updateMenu();setTimeout(()=>show('menu'),2400);gameLoop()});
+window.addEventListener('load',()=>{startLocalAutosave();spawnParticles();updateMenu();setTimeout(()=>show('menu'),2400);gameLoop()});
 </script>
 </body>
 </html>
